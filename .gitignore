@@ -1,0 +1,18 @@
+# Build artifacts
+barnes_hut
+src/*.o
+
+# Output data (large JSON files)
+output/*.json
+
+# macOS
+.DS_Store
+
+# Editor files
+*.swp
+*.swo
+*~
+
+# Coursework files
+hw3.pdf
+Analysis.pdf
